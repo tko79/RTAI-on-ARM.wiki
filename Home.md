@@ -1,4 +1,4 @@
-Welcome to the RTAI-on-ARM wiki!
+**Welcome to the RTAI-on-ARM wiki!**
 
 Beside the X86 and X86/64 architecture [RTAI](https://www.rtai.org) also
 supports ARM.
