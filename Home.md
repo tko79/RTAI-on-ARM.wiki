@@ -12,6 +12,7 @@ already integrated into RTAI. Documentation (mainly via the wiki), test scripts
 and test results are also part of this repository.
 
 - [Log](https://github.com/tko79/RTAI-on-ARM/wiki/Log)
+- [PortingGuide](https://github.com/tko79/RTAI-on-ARM/wiki/PortingGuide)
 
 ***
 
