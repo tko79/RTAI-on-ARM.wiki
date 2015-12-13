@@ -77,58 +77,58 @@ First of all we have to choose a kernel version which is supported by RTAI (see
 (either a vanilla kernel or a board-specific kernel, patched by the distributor
 of the board) to the kernel version from (1) (see 2 below).
 
-Note: After step (2) we have a kernel version with patches for our board which
-      is also known to work with RTAI (see 1).
+Note: _After step (2) we have a kernel version with patches for our board which
+      is also known to work with RTAI (see 1)._
 
-Note: Until now RTAI isn't involved in the porting process.
+Note: _Until now RTAI isn't involved in the porting process._
 
 The RTAI port to our board is done in step (3), starting with the kernel from
 (2). The first thing to do is to apply the IPIPE patch to the kernel (see 3.1).
 After successfully applying the patch, the kernel should compile and boot. For
 that we need to implement some dummy functions.
 
-Note: The kernel doesn't need working IPIPE code. We don't use the IPIPE
+Note: _The kernel doesn't need working IPIPE code. We don't use the IPIPE
       functionality at the moment! We just need a kernel with IPIPE support to
       configure RTAI. (RTAI checks the kernel if an IPIPE patch is applied.) So
-      implementing dummies is ok here and now.
+      implementing dummies is ok here and now._
 
-Note: We now have a well prepared kernel: The kernel supports our board and is
+Note: _We now have a well prepared kernel: The kernel supports our board and is
       also supported by RTAI plus the IPIPE patch applies cleanly and the
-      system is able to boot.
+      system is able to boot._
 
 Now we concentrate on configuring RTAI for our board. We need to add some dummy
 files and dummy code to configure RTAI but we don't need real code here (see
 3.2). Please use the RTAI version which fits to the kernel port (e.g. for
 L138/davinci: Linux-2.6.37.6 and RTAI-3.9.1)
 
-Note: While we're concentrating on the configuration of RTAI we use dummy files
+Note: _While we're concentrating on the configuration of RTAI we use dummy files
       and code. We want to successfully configure RTAI for our board, nothing
       else. We don't want to compile RTAI and therefore we don't need real and
-      working code at the moment.
+      working code at the moment._
 
 After the successful configuration of RTAI we have to implement our code. First
 we simply want to compile RTAI without errors due to missing arch-specific
 functions (see 3.3). Again no real code is necessary at this stage.
 
-Note: For a successful compilation we need to implement some dummy functions.
+Note: _For a successful compilation we need to implement some dummy functions.
       Again we don't need real code here. We just want to compile RTAI (and the
-      kernel) without errors.
+      kernel) without errors._
 
 The next step (3.4) is the real code implementation (basically timer stuff),
 the porting work itself.
 
-Note: The steps 3.1, 3.2 and 3.3 are preparing the kernel and RTAI for the real
-      port. The real porting work is done only in 3.4.
+Note: _The steps 3.1, 3.2 and 3.3 are preparing the kernel and RTAI for the real
+      port. The real porting work is done only in 3.4._
 
-Note: After step 3 we have a first RTAI patch for our board. Most probably this
+Note: _After step 3 we have a first RTAI patch for our board. Most probably this
       port is done with an ancient or at least old kernel but it adds support
-      for our board to RTAI.
+      for our board to RTAI._
 
 The last step (4) is the port of the RTAI support (done in (3)) to a recent
 kernel, the kernel we started with in (2).
 
-Note: We're done with the porting work and have ported RTAI to our board,
-      running on a recent kernel.
+Note: _We're done with the porting work and have ported RTAI to our board,
+      running on a recent kernel._
 
 1   Choose a linux kernel with Adeos/IPIPE/RTAI support for ARM
 ---------------------------------------------------------------
@@ -173,8 +173,7 @@ you'll have RTAI patches to start with.
 Maybe you'll have to add support for your processor (RTAI configuration) and
 some other things to RTAI in this step too.
 
-3.1 Apply the IPIPE patch to the backported kernel
---------------------------------------------------
+### 3.1 Apply the IPIPE patch to the backported kernel
 
 To configure (and compile) RTAI it's mandatory to have an IPIPE-patched and
 compiled kernel. So let's apply the IPIPE patch to the already backported
@@ -197,8 +196,7 @@ Modified files:
     - include/linux/ipipe_tickdev.h
     - kernel/sched.c
 
-3.2 Prepare RTAI for the new ARM subarchitecture
-------------------------------------------------
+### 3.2 Prepare RTAI for the new ARM subarchitecture
 
 RTAI must support the new subarchitecture. If the subarchitecture isn't
 supported the configure script ends with the error message: `Unsupported ARM
@@ -227,8 +225,7 @@ Modified files:
     - base/include/asm-arm/arch-<subarch>/rtai_exports.h
     - base/include/asm-arm/arch-<subarch>/rtai_timer.h
 
-3.3 Compiling RTAI against the IPIPE-enabled kernel
----------------------------------------------------
+### 3.3 Compiling RTAI against the IPIPE-enabled kernel
 
 Modified files:
 
@@ -238,8 +235,7 @@ Modified files:
     - base/include/asm-arm/arch-<subarch>/rtai_timer.h
     - base/include/asm-arm/rtai_hal.h
 
-3.4 Implementing code in the dummy functions - The real porting work
---------------------------------------------------------------------
+### 3.4 Implementing code in the dummy functions - The real porting work
 
 Finally we have to implement functional code in the dummy functions and the
 defines have to be set to correct values. The better part of it should be the
@@ -264,4 +260,5 @@ latest kernel but without support for RTAI.
 
 -------------------------------------
 T. Koschorrek <devel@koschorrek.com>
+
 Copyright (C) 2015 Torsten Koschorrek
