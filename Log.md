@@ -5,3 +5,5 @@
 **cw49/15** What's next added to the home of the wiki.
 
 **cw50/15** PortingGuide added to the wiki.
+
+**cw51/15** FAQ added to the wiki.
