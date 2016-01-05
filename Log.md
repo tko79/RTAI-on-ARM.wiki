@@ -9,3 +9,5 @@
 **cw51/15** FAQ added to the wiki.
 
 **cw52/15** No update: _Christmas!_
+
+**cw53/15** SupportedBoards added to the wiki.
