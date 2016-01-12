@@ -11,3 +11,5 @@
 **cw52/15** No update: _Christmas!_
 
 **cw53/15** SupportedBoards added to the wiki.
+
+**cw01/16** Updates in SupportedBoards (changes not committed yet).
