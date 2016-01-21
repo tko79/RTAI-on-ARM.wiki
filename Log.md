@@ -13,3 +13,5 @@
 **cw53/15** SupportedBoards added to the wiki.
 
 **cw01/16** Updates in SupportedBoards (changes not committed yet).
+
+**cw02/16** No update: _due to lack of time_!
