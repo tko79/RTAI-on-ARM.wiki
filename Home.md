@@ -22,4 +22,4 @@ and test results are also part of this repository.
 
 - board: davinci/omap-l138
 - port: davinci/omap-l138: rtai-3.9.1 -> rtai-3.9.2
-- wiki: add SupportedBoards
+- wiki: minor modifications & cleanup
