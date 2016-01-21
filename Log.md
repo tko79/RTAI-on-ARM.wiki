@@ -8,10 +8,10 @@
 
 **cw51/15** FAQ added to the wiki.
 
-**cw52/15** No update: _Christmas!_
+**cw52/15** [No update: _Christmas!_ ]
 
 **cw53/15** SupportedBoards added to the wiki.
 
-**cw01/16** Updates in SupportedBoards (changes not committed yet).
+**cw01/16** SupportedBoards updated (changes not committed yet).
 
-**cw02/16** No update: _due to lack of time_!
+**cw02/16** [No update: _due to lack of time!_ ]
