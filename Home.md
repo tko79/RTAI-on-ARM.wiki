@@ -11,10 +11,14 @@ related patches, including development patches as well as patches which are
 already integrated into RTAI. Documentation (mainly via the wiki), test scripts
 and test results are also part of this repository.
 
-- [Log](https://github.com/tko79/RTAI-on-ARM/wiki/Log)
-- [PortingGuide](https://github.com/tko79/RTAI-on-ARM/wiki/PortingGuide)
-- [FAQ](https://github.com/tko79/RTAI-on-ARM/wiki/FAQ)
-- [SupportedBoards](https://github.com/tko79/RTAI-on-ARM/wiki/SupportedBoards)
+- [PortingGuide](https://github.com/tko79/RTAI-on-ARM/wiki/PortingGuide):
+  Porting Guide to show how to add RTAI support to a new board
+- [SupportedBoards](https://github.com/tko79/RTAI-on-ARM/wiki/SupportedBoards):
+  List and description of ARM boards supported by RTAI
+- [FAQ](https://github.com/tko79/RTAI-on-ARM/wiki/FAQ): Frequently Asked
+  Questions
+- [Log](https://github.com/tko79/RTAI-on-ARM/wiki/Log): Logging of actions in
+  scope of the RTAI-on-ARM repository
 
 ***
 
