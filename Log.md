@@ -15,3 +15,5 @@
 **cw01/16** SupportedBoards updated (changes not committed yet).
 
 **cw02/16** [No update: _due to lack of time!_ ]
+
+**cw03/16** SupportedBoards updated (list of boards) as well as minor modifications in Home and Log.
