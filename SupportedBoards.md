@@ -13,3 +13,20 @@ Overview
 
 Processors
 ==========
+
+OMAP-L138 (OMAP-L138 EVM)
+-------------------------
+
+![omap_l138_evm](omap_l138_evm_640x480.jpg)
+
+generic:
+
+- **core:**            ARM926EJ-S
+- **cpu:**             OMAP-L138
+- **cpu frequency:**   800 MHz
+- **boards:**          OMAP-L138 EVM
+
+versions:
+
+- **linux:**           2.6.37.6
+- **rtai:**            3.9.1
