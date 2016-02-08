@@ -19,3 +19,5 @@
 **cw03/16** SupportedBoards updated (list of boards) and minor modifications in Home and Log.
 
 **cw04/16** SupportedBoards updated: preparation of processor/board descriptions
+
+**cw05/16** SupportedBoards updated: OMAP-L138 EVM added
