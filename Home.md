@@ -26,4 +26,4 @@ and test results are also part of this repository.
 
 - board: davinci/omap-l138
 - port: davinci/omap-l138: rtai-3.9.1 -> rtai-3.9.2
-- wiki: add detailed processor/board descriptions to SupportedBoards
+- wiki: add test document draft to SupportedBoards
