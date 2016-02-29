@@ -21,3 +21,5 @@
 **cw04/16** SupportedBoards updated: preparation of processor/board descriptions
 
 **cw05/16** SupportedBoards updated: OMAP-L138 EVM added
+
+**cw06/16** Thoughts about board tests (no changes committed).
