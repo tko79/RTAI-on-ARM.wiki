@@ -16,11 +16,11 @@
 
 **cw02/16** [No update: _due to lack of time!_ ]
 
-**cw03/16** SupportedBoards updated (list of boards) and minor modifications in Home and Log.
+**cw03/16** SupportedBoards updated: list of boards. Minor modifications in Home and Log.
 
-**cw04/16** SupportedBoards updated: preparation of processor/board descriptions
+**cw04/16** SupportedBoards updated: preparation of processor/board descriptions.
 
-**cw05/16** SupportedBoards updated: OMAP-L138 EVM added
+**cw05/16** SupportedBoards updated: OMAP-L138 EVM added.
 
 **cw06/16** Thoughts about board tests (no changes committed).
 
