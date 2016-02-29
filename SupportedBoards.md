@@ -1,15 +1,15 @@
 Overview
 ========
 
-| processor     | core         | board          | Linux     | RTAI  | status      | test     |
-|---------------|--------------|----------------|-----------|-------|-------------|----------|
-| PXA255        | XScale       | Triton LP      | 2.6.7     | 3.0   | integrated  | untested |
-| EP9301        | ARM920T      | Cirrus EDB9301 | 2.4.21    | 3.2   | integrated  | untested |
-| AT91SAM926x   | ARM926EJ-S   | AT91SAM9260-EK | 2.6.20.13 | 3.7   | integrated  | untested |
-| iMXL          | ARM920T      | SCB9328        | 2.6.7     | 3.7   | integrated  | untested |
-| OMAP-L138     | ARM926EJ-S   | OMAP-L138 EVM  | 2.6.37.6  | 3.9.1 | patch       | untested |
-| OMAP3530      | Cortex-A8    | BeagleBoard    | n.a.      | n.a.  | development | untested |
-| BCM2835       | ARM1176JZF-S | RasperryPi     | n.a.      | n.a.  | development | untested |
+| <sub>processor     | <sub>core         | <sub>board          | <sub>Linux     | <sub>RTAI  | <sub>status      | <sub>test     |
+|--------------------|-------------------|---------------------|----------------|------------|------------------|---------------|
+| <sub>PXA255        | <sub>XScale       | <sub>Triton LP      | <sub>2.6.7     | <sub>3.0   | <sub>integrated  | <sub>untested |
+| <sub>EP9301        | <sub>ARM920T      | <sub>Cirrus EDB9301 | <sub>2.4.21    | <sub>3.2   | <sub>integrated  | <sub>untested |
+| <sub>AT91SAM926x   | <sub>ARM926EJ-S   | <sub>AT91SAM9260-EK | <sub>2.6.20.13 | <sub>3.7   | <sub>integrated  | <sub>untested |
+| <sub>iMXL          | <sub>ARM920T      | <sub>SCB9328        | <sub>2.6.7     | <sub>3.7   | <sub>integrated  | <sub>untested |
+| <sub>OMAP-L138     | <sub>ARM926EJ-S   | <sub>OMAP-L138 EVM  | <sub>2.6.37.6  | <sub>3.9.1 | <sub>patch       | <sub>untested |
+| <sub>OMAP3530      | <sub>Cortex-A8    | <sub>BeagleBoard    | <sub>n.a.      | <sub>n.a.  | <sub>development | <sub>untested |
+| <sub>BCM2835       | <sub>ARM1176JZF-S | <sub>RasperryPi     | <sub>n.a.      | <sub>n.a.  | <sub>development | <sub>untested |
 
 Processors
 ==========
