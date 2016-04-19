@@ -27,3 +27,17 @@
 **cw07/16** Thoughts about board tests (no changes committed).
 
 **cw08/16** [No update: _due to lack of time!_ ]
+
+**cw09/16** Thoughts about board tests: description and logfile (no changes committed).
+
+**cw10/16** [No update: _due to lack of time!_ ]
+
+**cw11/16** [No update: _due to lack of time!_ ]
+
+**cw12/16** [No update: _Eastern!_ ]
+
+**cw13/16** [No update: _due to lack of time!_ ]
+
+**cw14/16** [No update: _due to lack of time!_ ]
+
+**cw15/16** Thoughts about board tests: description and logfile (no changes committed).
