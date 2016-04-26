@@ -41,3 +41,5 @@
 **cw14/16** [No update: _due to lack of time!_ ]
 
 **cw15/16** Thoughts about board tests: description and logfile (no changes committed).
+
+**cw16/16** Some changes in SupportedBoards. COPYING file added. Board test logfiles.
