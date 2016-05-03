@@ -43,3 +43,5 @@
 **cw15/16** Thoughts about board tests: description and logfile (no changes committed).
 
 **cw16/16** Some changes in SupportedBoards. COPYING file added. Board test logfiles.
+
+**cw17/16** Board tests: _plain.log added.
