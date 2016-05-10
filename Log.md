@@ -45,3 +45,5 @@
 **cw16/16** Some changes in SupportedBoards. COPYING file added. Board test logfiles.
 
 **cw17/16** Board tests: _plain.log added.
+
+**cw18/16** Board tests: _plain.log added.
