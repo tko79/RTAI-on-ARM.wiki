@@ -47,3 +47,5 @@
 **cw17/16** Board tests: _plain.log added.
 
 **cw18/16** Board tests: _plain.log added.
+
+**cw19/16** Board tests: l138 board test.
