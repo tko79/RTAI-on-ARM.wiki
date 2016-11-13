@@ -69,3 +69,5 @@
 ...
 
 **cw41/16** [ _..._ ]
+
+**cw42/16** Support for porting Odroid-XU4 board (no changes committed).
