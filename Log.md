@@ -58,4 +58,12 @@
 
 **cw43/16** [No update: _due to lack of time!_ ]
 
-**cw18/17** [ _..._ ]
+**cw06/17** [ _..._ ]
+
+**cw07/17** Support: status RTAI on ARM
+
+**cw08/17** [No update: _due to lack of time!_ ]
+
+**cw17/17** [ _..._ ]
+
+**cw18/17** Support: ARM8 / BCM2837 & Raspbian
