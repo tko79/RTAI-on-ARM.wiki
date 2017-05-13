@@ -60,10 +60,10 @@
 
 **cw06/17** [ _..._ ]
 
-**cw07/17** Support: status RTAI on ARM
+**cw07/17** Support: status RTAI on ARM (no changes committed)
 
 **cw08/17** [No update: _due to lack of time!_ ]
 
 **cw17/17** [ _..._ ]
 
-**cw18/17** Support: ARM8 / BCM2837 & Raspbian
+**cw18/17** Support: ARM8 / BCM2837 & Raspbian (no changes committed)
