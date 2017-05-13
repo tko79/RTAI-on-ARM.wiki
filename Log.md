@@ -32,13 +32,13 @@
 
 **cw10/16** [No update: _due to lack of time!_ ]
 
-**cw11/16** [No update: _due to lack of time!_ ]
+**cw11/16** [ _..._ ]
 
 **cw12/16** [No update: _Eastern!_ ]
 
 **cw13/16** [No update: _due to lack of time!_ ]
 
-**cw14/16** [No update: _due to lack of time!_ ]
+**cw14/16** [ _..._ ]
 
 **cw15/16** Thoughts about board tests: description and logfile (no changes committed).
 
@@ -52,36 +52,10 @@
 
 **cw20/16** [No update: _due to lack of time!_ ]
 
-**cw21/16** [ _..._ ]
-
-...
-
-**cw30/16** [ _..._ ]
-
-...
-
-**cw32/16** [ _..._ ]
-
-...
-
-**cw35/16** [ _..._ ]
-
-...
-
 **cw41/16** [ _..._ ]
 
 **cw42/16** Support for porting Odroid-XU4 board (no changes committed).
 
 **cw43/16** [No update: _due to lack of time!_ ]
-
-**cw44/16** [ _..._ ]
-
-...
-
-**cw52/16** [ _..._ ]
-
-**cw01/17** [No update: _due to lack of time!_ ]
-
-...
 
 **cw18/17** [ _..._ ]
