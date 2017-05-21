@@ -69,3 +69,5 @@
 **cw18/17** Support: ARM8 / BCM2837 & Raspbian (no changes committed)
 
 **cw19/17** Some minor changes. Issues added to project.
+
+**cw20/17** Some minor changes (readme, copyright).
