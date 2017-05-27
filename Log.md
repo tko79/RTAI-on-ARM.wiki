@@ -12,7 +12,7 @@
 
 **cw53/15** SupportedBoards added to the wiki
 
-**cw01/16** SupportedBoards updated (changes not committed yet)
+**cw01/16** SupportedBoards updated _(changes not committed yet)_
 
 **cw02/16** [No update: _due to lack of time!_ ]
 
@@ -22,13 +22,13 @@
 
 **cw05/16** SupportedBoards updated: OMAP-L138 EVM added
 
-**cw06/16** Thoughts about board tests (no changes committed)
+**cw06/16** Thoughts about board tests _(no changes committed)_
 
-**cw07/16** Thoughts about board tests (no changes committed)
+**cw07/16** Thoughts about board tests _(no changes committed)_
 
 **cw08/16** [No update: _due to lack of time!_ ]
 
-**cw09/16** Thoughts about board tests: description and logfile (no changes committed)
+**cw09/16** Thoughts about board tests: description and logfile _(no changes committed)_
 
 **cw10/16** [No update: _due to lack of time!_ ]
 
@@ -40,7 +40,7 @@
 
 **cw14/16** [ _..._ ]
 
-**cw15/16** Thoughts about board tests: description and logfile (no changes committed)
+**cw15/16** Thoughts about board tests: description and logfile _(no changes committed)_
 
 **cw16/16** Some changes in SupportedBoards, COPYING file added, board test logfiles
 
@@ -54,19 +54,19 @@
 
 **cw41/16** [ _..._ ]
 
-**cw42/16** Support: porting Odroid-XU4 board (no changes committed)
+**cw42/16** Support: porting Odroid-XU4 board _(no changes committed)_
 
 **cw43/16** [No update: _due to lack of time!_ ]
 
 **cw06/17** [ _..._ ]
 
-**cw07/17** Support: status RTAI on ARM (no changes committed)
+**cw07/17** Support: status RTAI on ARM _(no changes committed)_
 
 **cw08/17** [No update: _due to lack of time!_ ]
 
 **cw17/17** [ _..._ ]
 
-**cw18/17** Support: ARM8 / BCM2837 & Raspbian (no changes committed)
+**cw18/17** Support: ARM8 / BCM2837 & Raspbian _(no changes committed)_
 
 **cw19/17** Some minor changes. Issues added to project.
 
