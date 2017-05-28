@@ -71,3 +71,5 @@
 **cw19/17** Some minor changes. Issues added to project.
 
 **cw20/17** Some minor changes (readme, copyright).
+
+**cw21/17** **first development release version 0.1.0**
