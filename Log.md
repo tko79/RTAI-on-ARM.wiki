@@ -73,3 +73,5 @@
 **cw20/17** Some minor changes (readme, copyright).
 
 **cw21/17** **first development release version 0.1.0**
+
+**cw22/17** changes in log2pdf.sh and in documentation
