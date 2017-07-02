@@ -77,3 +77,5 @@
 **cw22/17** changes in log2pdf.sh and in documentation
 
 **cw23/17** some changes here and there, omapl138 v1 test updated
+
+**cw24/17** omapl138 v1 test preparations _(no changes committed)_
