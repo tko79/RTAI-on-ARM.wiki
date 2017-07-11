@@ -81,3 +81,5 @@
 **cw24/17** omapl138 v1 test preparations _(no changes committed)_
 
 **cw25/17** omapl138 v1 test preparations _(no changes committed)_
+
+**cw26/17** omapl138 v1 test preparations. Documentation: Readme, Vision.
