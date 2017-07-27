@@ -85,3 +85,5 @@
 **cw26/17** omapl138 v1 test preparations. Documentation: Readme, Vision.
 
 **cw27/17** Documentation: Readme, log2pdf man page updated/added.
+
+**cw28/17** omapl138 v1 test preparations: buildroot patch _(no changes committed)_
