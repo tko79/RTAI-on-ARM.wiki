@@ -87,3 +87,5 @@
 **cw27/17** Documentation: Readme, log2pdf man page updated/added.
 
 **cw28/17** omapl138 v1 test preparations: buildroot patch _(no changes committed)_
+
+**cw29/17** some documentation and planning _(no changes committed)_
