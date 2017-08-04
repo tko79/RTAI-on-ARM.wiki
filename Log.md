@@ -89,3 +89,5 @@
 **cw28/17** omapl138 v1 test preparations: buildroot patch _(no changes committed)_
 
 **cw29/17** some documentation and planning _(no changes committed)_
+
+**cw30/17** [No update: _due to lack of time!_ ]
