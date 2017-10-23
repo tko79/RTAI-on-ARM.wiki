@@ -99,3 +99,19 @@
 **cw33/17** [No update: _Vacation!_ ]
 
 **cw34/17** [No update: _Vacation!_ ]
+
+**cw35/17** omapl138 v1 test preparations: br,gcc,patches _(no changes committed)_
+
+**cw36/17** omapl138 v1 test preparations: br,gcc,patches _(no changes committed)_
+
+**cw37/17** omapl138 v1 test preparations: new buildroot patch
+
+**cw38/17** plain and omapl138 v1 tests
+
+**cw39/17** plain and omapl138 v1 tests
+
+**cw40/17** **second development release version 0.2.0**
+
+**cw41/17** plain test updated (documentation)
+
+**cw42/17** [No update: _due to lack of time!_ ]
