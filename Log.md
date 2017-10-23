@@ -96,9 +96,7 @@
 
 **cw32/17** [No update: _Vacation!_ ]
 
-**cw33/17** [No update: _Vacation!_ ]
-
-**cw34/17** [No update: _Vacation!_ ]
+**cw34/17** [ _..._ ]
 
 **cw35/17** omapl138 v1 test preparations: br,gcc,patches _(no changes committed)_
 
