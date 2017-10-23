@@ -14,7 +14,7 @@
 
 **cw01/16** SupportedBoards updated _(changes not committed yet)_
 
-**cw02/16** [No update: _due to lack of time!_ ]
+**cw02/16** [No update!]
 
 **cw03/16** SupportedBoards updated: list of boards, minor modifications in Home and Log
 
@@ -26,17 +26,17 @@
 
 **cw07/16** Thoughts about board tests _(no changes committed)_
 
-**cw08/16** [No update: _due to lack of time!_ ]
+**cw08/16** [No update!]
 
 **cw09/16** Thoughts about board tests: description and logfile _(no changes committed)_
 
-**cw10/16** [No update: _due to lack of time!_ ]
+**cw10/16** [No update!]
 
 **cw11/16** [ _..._ ]
 
 **cw12/16** [No update: _Eastern!_ ]
 
-**cw13/16** [No update: _due to lack of time!_ ]
+**cw13/16** [No update!]
 
 **cw14/16** [ _..._ ]
 
@@ -50,19 +50,19 @@
 
 **cw19/16** Board tests: l138 board test
 
-**cw20/16** [No update: _due to lack of time!_ ]
+**cw20/16** [No update!]
 
 **cw41/16** [ _..._ ]
 
 **cw42/16** Support: porting Odroid-XU4 board _(no changes committed)_
 
-**cw43/16** [No update: _due to lack of time!_ ]
+**cw43/16** [No update!]
 
 **cw06/17** [ _..._ ]
 
 **cw07/17** Support: status RTAI on ARM _(no changes committed)_
 
-**cw08/17** [No update: _due to lack of time!_ ]
+**cw08/17** [No update!]
 
 **cw17/17** [ _..._ ]
 
@@ -90,9 +90,9 @@
 
 **cw29/17** some documentation and planning _(no changes committed)_
 
-**cw30/17** [No update: _due to lack of time!_ ]
+**cw30/17** [No update!]
 
-**cw31/17** [No update: _due to lack of time!_ ]
+**cw31/17** [No update!]
 
 **cw32/17** [No update: _Vacation!_ ]
 
@@ -112,4 +112,4 @@
 
 **cw41/17** plain test updated (documentation)
 
-**cw42/17** [No update: _due to lack of time!_ ]
+**cw42/17** [No update!]
