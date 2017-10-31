@@ -113,3 +113,5 @@
 **cw41/17** plain test updated (documentation)
 
 **cw42/17** [No update!]
+
+**cw43/17** omapl138: patch: fixing/improving oneshot mode _(no changes committed)_
