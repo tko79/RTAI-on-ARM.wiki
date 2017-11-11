@@ -115,3 +115,5 @@
 **cw42/17** [No update!]
 
 **cw43/17** omapl138: patch: fixing/improving oneshot mode _(no changes committed)_
+
+**cw44/17** **intermediate release version 0.2.1**
