@@ -10,6 +10,7 @@ Overview
 | <sub>OMAP-L138     | <sub>ARM926EJ-S   | <sub>OMAP-L138 EVM  | <sub>2.6.37.6  | <sub>3.9.1 | <sub>patch       | <sub>[v1](https://github.com/tko79/RTAI-on-ARM/blob/master/boardtests/omapl138_v1_rtai3.9.1_linux2.6.37.6.log) |
 | <sub>OMAP3530      | <sub>Cortex-A8    | <sub>BeagleBoard    | <sub>n.a.      | <sub>n.a.  | <sub>development | <sub>untested |
 | <sub>BCM2835       | <sub>ARM1176JZF-S | <sub>RasperryPi     | <sub>n.a.      | <sub>n.a.  | <sub>development | <sub>untested |
+| <sub>H3            | <sub>Cortex-A7    | <sub>OrangePi       | <sub>n.a.      | <sub>n.a.  | <sub>development | <sub>untested |
 
 Processors
 ==========
